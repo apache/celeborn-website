@@ -20,6 +20,7 @@ license: |
 
 | Date              | Title                                                   | Brief                                                                                                                           |
 |-------------------|---------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
+| 2026 December 2   | New PMC Member: Zhentao Shuai                           | We are happy to announce Zhentao Shuai becomes a new Celeborn PMC member.                                                       |
 | 2026 August 16    | Release 0.7.0                                           | Celeborn release 0.7.0.                                                                                                         |
 | 2026 April 23     | Release 0.6.3                                           | Celeborn release 0.6.3.                                                                                                         |
 | 2025 December 8   | Release 0.6.2                                           | Celeborn release 0.6.2.                                                                                                         |

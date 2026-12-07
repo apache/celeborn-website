@@ -40,6 +40,7 @@ Current Celeborn PMC members are as follows:
 | Xiaofeng Jiang      | SteNicholas   | nicholasjiang@apache.org   |
 | Yi Zhu              | AngersZhuuuu  | angerszhuuuu@apache.org    |
 | Wei Wu              | powerwu       | powerwu@apache.org         |
+| Zhentao Shuai       | zaynt4606     | zaynt@apache.org           |
 
 ## Mentors
 
@@ -72,6 +73,5 @@ Current Celeborn Committers are as follows:
 | Xianming Lei        | leixm         | jerrylei@apache.org       |
 | Yifan Xia           | nafiyAix      | nafiyaix@apache.org       |
 | Yihe Li             | onebox-li     | liyihe@apache.org         |
-| Zhentao Shuai       | zaynt4606     | zaynt@apache.org          |
 | Zhongqiang Chen     | zhongqiangczq | zhongqiangchen@apache.org |
 

@@ -31,6 +31,7 @@ license: |
 | Xiaofeng Jiang      |
 | Yi Zhu              |
 | Wei Wu              |
+| Zhentao Shuai       |
 | Becket Qin          |
 | Duo Zhang           |
 | Lidong Dai          |
